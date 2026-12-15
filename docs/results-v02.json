@@ -1,0 +1,12 @@
+[
+  {
+    "q": "包裹三天没动静，订单A123，再不处理我就投诉曝光",
+    "a": "{\"category\":\"物流\",\"priority\":\"高\",\"sentiment\":\"愤怒\",\"summary\":\"客户反映订单A123包裹三天未更新，威胁投诉曝光\",\"key_info\":{\"订单号\":\"A123\",\"物流状态\":\"三天未更新\"},\"draft_reply\":\"您好，非常抱歉给您带来不便，关于订单A123的物流情况我们已记录并加急核查，核查后尽快向您反馈处理进展，请您放心。\",\"need_human\":true,\"reason\":\"客户威胁投诉曝光且物流异常未解决，按规则升级人工处理\",\"queue\":\"物流\",\"sla_hours\":2,\"confidence\":0.95}",
+    "err": "[usage] {'prompt_tokens': 209, 'total_tokens': 332, 'completion_tokens': 123, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 209}}"
+  },
+  {
+    "q": "这款杯子容量多少？想送人",
+    "a": "{\n  \"category\": \"咨询\",\n  \"priority\": \"低\",\n  \"sentiment\": \"平静\",\n  \"summary\": \"客户咨询杯子容量及送礼用途\",\n  \"key_info\": {},\n  \"draft_reply\": \"您好！感谢您的咨询。关于杯子的具体容量，建议您查看商品详情页或咨询店铺客服获取准确信息，这边无法直接确认具体参数。如果您是用于送礼，我们也可以帮您了解更多产品特色。请问还有什么可以帮您的吗？\",\n  \"need_human\": false,\n  \"reason\": \"客户仅咨询产品基本参数，未涉及投诉或退换，属于售前咨询，可由客服直接解答。\",\n  \"queue\": \"售前\",\n  \"sla_hours\": 24,\n  \"confidence\": 0.95\n}",
+    "err": "[usage] {'prompt_tokens': 203, 'total_tokens': 364, 'completion_tokens': 161, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 203}}"
+  }
+]

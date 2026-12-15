@@ -25,3 +25,5 @@ Key 只走环境变量，不进仓库。系统提示词见 [system_prompt.txt](s
 **wdd** — 设计、试跑、实测与维护。
 
 Copyright (c) 2026 wdd。本项目按 [MIT License](LICENSE) 授权；再分发须保留版权与许可声明并署名原作者。基座模型权重归其权利人，本仓不含权重，见 [NOTICE](NOTICE)。
+## v0.2 独立升级 (2026-12-15, wdd)
+参考同类结构化路由/SLA分流（只学方法不抄代码），独立差异：本地硬规则兜底——`validate.py`剥围栏修复JSON，并强制退款/赔偿/投诉/换货转人工，修复首跑need_human偏弱缺陷；新增queue/sla_hours/confidence可直接接工单系统。
