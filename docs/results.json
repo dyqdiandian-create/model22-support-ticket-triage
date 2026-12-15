@@ -1,0 +1,32 @@
+[
+ {
+  "q": "买了三天还没发货，订单号A123，再不发我就退款投诉了！",
+  "a": "{\"category\":\"物流\",\"priority\":\"中\",\"sentiment\":\"不满\",\"summary\":\"客户订单A123购买三天仍未发货，威胁退款投诉\",\"key_info\":{\"订单号\":\"A123\",\"购买时长\":\"三天\",\"发货状态\":\"未发货\",\"客户诉求\":\"尽快发货或退款\"},\"draft_reply\":\"尊敬的客户您好，非常抱歉给您带来不便，关于订单A123的发货情况，我们已记录并会尽快核查处理，核查后会第一时间回复您，请您耐心等待。\",\"need_human\":false,\"reason\":\"客户有退款投诉意向但尚未正式提出，需先核查物流情况\"}",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 155, 'total_tokens': 275, 'completion_tokens': 120, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 155}}"
+ },
+ {
+  "q": "请问这款杯子容量多少？能装热水吗？",
+  "a": "{\n  \"category\": \"咨询\",\n  \"priority\": \"低\",\n  \"sentiment\": \"平静\",\n  \"summary\": \"客户咨询杯子的容量和是否可装热水\",\n  \"key_info\": {},\n  \"draft_reply\": \"您好，感谢您的咨询！关于这款杯子的容量和是否适合装热水的问题，我需要先为您查询一下产品详细信息。核实清楚后我会尽快回复您，请稍等。\",\n  \"need_human\": false,\n  \"reason\": \"客户询问产品基础参数，未涉及退款赔偿或投诉，无需人工介入。\"\n}",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 150, 'total_tokens': 268, 'completion_tokens': 118, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 150}}"
+ },
+ {
+  "q": "收到的衣服袖口开线了，质量太差，要求换货。",
+  "a": "{\n  \"category\": \"质量\",\n  \"priority\": \"中\",\n  \"sentiment\": \"不满\",\n  \"summary\": \"客户反馈衣服袖口开线，质量太差，要求换货。\",\n  \"key_info\": {\n    \"问题部位\": \"袖口\",\n    \"问题描述\": \"开线\",\n    \"客户诉求\": \"换货\"\n  },\n  \"draft_reply\": \"您好，抱歉给您带来不好的体验。关于衣服袖口开线的情况，我们会尽快为您核查处理。\",\n  \"need_human\": false,\n  \"reason\": \"客户反馈质量问题并要求换货，需先核查订单和具体情况。\",\n  \"draft_reply\": \"您好，抱歉给您带来不好的体验。关于衣服袖口开线的问题，我们会尽快为您核查处理，之后再回复您。\"\n}",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 152, 'total_tokens': 321, 'completion_tokens': 169, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 152}}"
+ },
+ {
+  "q": "快递显示已签收但我没收到，帮我查一下。",
+  "a": "```json\n{\n  \"category\": \"物流\",\n  \"priority\": \"中\",\n  \"sentiment\": \"平静\",\n  \"summary\": \"客户反馈快递显示已签收但未实际收到货，请求查询核实。\",\n  \"key_info\": {\n    \"物流异常\": \"显示已签收但未收到\"\n  },\n  \"draft_reply\": \"您好！非常抱歉给您带来不便。快递显示已签收但您未实际收到货，我们需要进一步核实物流详情。请您提供一下订单号或快递单号，我们会尽快为您查询并跟进处理，核查完毕后第一时间回复您。\",\n  \"need_human\": false,\n  \"reason\": \"快递签收异常属于物流查询类问题，需核实后回复，暂未涉及退款赔偿诉求。\"\n}\n```",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 151, 'total_tokens': 310, 'completion_tokens': 159, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 151}}"
+ },
+ {
+  "q": "东西收到了，很满意，谢谢客服。",
+  "a": "```json\n{\n  \"category\": \"咨询\",\n  \"priority\": \"低\",\n  \"sentiment\": \"满意\",\n  \"summary\": \"客户确认收到商品并表示满意，感谢客服。\",\n  \"key_info\": {\n    \"商品状态\": \"已收到\"\n  },\n  \"draft_reply\": \"不客气！很高兴商品已顺利送达并让您满意。如果之后有任何问题，欢迎随时联系我们，祝您生活愉快！\",\n  \"need_human\": false,\n  \"reason\": \"客户反馈正面，无投诉或退款诉求，无需人工介入。\"\n}\n```",
+  "ok": true,
+  "stderr": "[router] 原账号user_90260579 usage={'prompt_tokens': 146, 'total_tokens': 264, 'completion_tokens': 118, 'prompt_tokens_details': {'cached_tokens': 0, 'text_tokens': 146}}"
+ }
+]
