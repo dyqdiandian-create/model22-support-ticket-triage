@@ -1,0 +1,64 @@
+{
+  "data": "SYNTHETIC: template-generated + hand-written hard cases; not real tickets",
+  "author": "wdd",
+  "all": {
+    "triage": {
+      "n": 122,
+      "category_acc": 0.9836,
+      "category_macro_f1": 0.9829,
+      "priority_acc": 0.9672,
+      "sentiment_acc": 0.9672,
+      "need_human_acc": 1.0,
+      "need_human_recall": 1.0,
+      "queue_acc": 0.9836,
+      "draft_unique_ratio": 0.5656
+    },
+    "baseline_first_keyword": {
+      "n": 122,
+      "category_acc": 0.4344,
+      "category_macro_f1": 0.4484,
+      "priority_acc": 0.3934,
+      "sentiment_acc": 0.6393,
+      "need_human_acc": 0.6393,
+      "need_human_recall": 0.0,
+      "queue_acc": 0.1885,
+      "draft_unique_ratio": 0.0082
+    }
+  },
+  "hard_subset": {
+    "triage": {
+      "n": 12,
+      "category_acc": 0.8333,
+      "category_macro_f1": 0.8248,
+      "priority_acc": 0.8333,
+      "sentiment_acc": 1.0,
+      "need_human_acc": 1.0,
+      "need_human_recall": 1.0,
+      "queue_acc": 0.8333,
+      "draft_unique_ratio": 0.8333
+    },
+    "baseline_first_keyword": {
+      "n": 12,
+      "category_acc": 0.5833,
+      "category_macro_f1": 0.5867,
+      "priority_acc": 0.25,
+      "sentiment_acc": 0.5,
+      "need_human_acc": 0.5833,
+      "need_human_recall": 0.0,
+      "queue_acc": 0.25,
+      "draft_unique_ratio": 0.0833
+    }
+  },
+  "errors": [
+    {
+      "text": "钱什么时候能回来，我已经把东西寄回去了",
+      "gold": "退款",
+      "pred": "其他"
+    },
+    {
+      "text": "谢谢，物流很快，很满意",
+      "gold": "咨询",
+      "pred": "物流"
+    }
+  ]
+}

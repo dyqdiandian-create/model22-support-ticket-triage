@@ -27,3 +27,13 @@ Key 只走环境变量，不进仓库。系统提示词见 [system_prompt.txt](s
 Copyright (c) 2026 wdd。本项目按 [MIT License](LICENSE) 授权；再分发须保留版权与许可声明并署名原作者。基座模型权重归其权利人，本仓不含权重，见 [NOTICE](NOTICE)。
 ## v0.2 独立升级 (2026-12-15, wdd)
 参考同类结构化路由/SLA分流（只学方法不抄代码），独立差异：本地硬规则兜底——`validate.py`剥围栏修复JSON，并强制退款/赔偿/投诉/换货转人工，修复首跑need_human偏弱缺陷；新增queue/sla_hours/confidence可直接接工单系统。
+
+## v0.3 离线确定性分诊层 (2026-12-26, wdd)
+新增 `triage.py`：零依赖、无网络，先于 LLM 做意图/紧急度/影响/情感分诊与硬熔断转人工，
+低置信路由人工分诊；draft_reply 回引问题词/订单号去模板化，不承诺金额/赔偿/时效。
+```bash
+python3 triage.py "包裹三天没动静，订单号A123，再不处理我就投诉曝光"
+python3 eval.py
+```
+合成评测 122 条（模板110+难例12，非真实工单，分数高估）：类别准确率 98.36%（基线43.44%）、
+宏F1 98.29%、转人工召回 100%；难例类别 83.33%。详见 [docs/grading-v03.md](docs/grading-v03.md)。
